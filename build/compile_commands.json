@@ -1,0 +1,14 @@
+[
+{
+  "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/UniversityClone.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UniversityClone.dir\\main.cpp.obj -c F:\\UniversityClone\\main.cpp",
+  "file": "F:/UniversityClone/main.cpp",
+  "output": "CMakeFiles/UniversityClone.dir/main.cpp.obj"
+},
+{
+  "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\gcc.exe  @CMakeFiles/UniversityClone.dir/includes_C.rsp -g -o CMakeFiles\\UniversityClone.dir\\external\\glad\\src\\gl.c.obj -c F:\\UniversityClone\\external\\glad\\src\\gl.c",
+  "file": "F:/UniversityClone/external/glad/src/gl.c",
+  "output": "CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj"
+}
+]

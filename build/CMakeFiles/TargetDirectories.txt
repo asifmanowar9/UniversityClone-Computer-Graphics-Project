@@ -1,0 +1,3 @@
+F:/UniversityClone/build/CMakeFiles/UniversityClone.dir
+F:/UniversityClone/build/CMakeFiles/edit_cache.dir
+F:/UniversityClone/build/CMakeFiles/rebuild_cache.dir
