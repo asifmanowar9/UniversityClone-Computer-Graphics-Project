@@ -13,6 +13,7 @@ CMakeFiles/UniversityClone.dir/main.cpp.obj: F:\UniversityClone\main.cpp \
  C:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h \
  C:/mingw64/x86_64-w64-mingw32/include/stddef.h \
  F:/UniversityClone/external/glfw/glfw-3.4.bin.WIN64/include/GLFW/glfw3.h \
+ F:\UniversityClone\Camera2D.h \
  F:/UniversityClone/external/glm/glm/glm.hpp \
  F:/UniversityClone/external/glm/glm/detail/_fixes.hpp \
  C:/mingw64/include/c++/15.2.0/cmath \
@@ -249,6 +250,38 @@ CMakeFiles/UniversityClone.dir/main.cpp.obj: F:\UniversityClone\main.cpp \
  F:/UniversityClone/external/glm/glm/detail/type_half.inl \
  F:/UniversityClone/external/glm/glm/integer.hpp \
  F:/UniversityClone/external/glm/glm/detail/func_integer.inl \
+ F:\UniversityClone\Shader.h F:\UniversityClone\SpriteRenderer.h \
+ F:\UniversityClone\Texture2D.h C:/mingw64/include/c++/15.2.0/string \
+ C:/mingw64/include/c++/15.2.0/bits/stringfwd.h \
+ C:/mingw64/include/c++/15.2.0/bits/char_traits.h \
+ C:/mingw64/include/c++/15.2.0/bits/postypes.h \
+ C:/mingw64/include/c++/15.2.0/cwchar \
+ C:/mingw64/x86_64-w64-mingw32/include/wchar.h \
+ C:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
+ C:/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h \
+ C:/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h \
+ C:/mingw64/x86_64-w64-mingw32/include/_mingw_stat64.h \
+ C:/mingw64/x86_64-w64-mingw32/include/swprintf.inl \
+ C:/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h \
+ C:/mingw64/include/c++/15.2.0/bits/localefwd.h \
+ C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/c++locale.h \
+ C:/mingw64/include/c++/15.2.0/clocale \
+ C:/mingw64/x86_64-w64-mingw32/include/locale.h \
+ C:/mingw64/x86_64-w64-mingw32/include/stdio.h \
+ C:/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
+ C:/mingw64/include/c++/15.2.0/iosfwd \
+ C:/mingw64/include/c++/15.2.0/cctype \
+ C:/mingw64/x86_64-w64-mingw32/include/ctype.h \
+ C:/mingw64/include/c++/15.2.0/bits/ostream_insert.h \
+ C:/mingw64/include/c++/15.2.0/bits/cxxabi_forced.h \
+ C:/mingw64/include/c++/15.2.0/bits/basic_string.h \
+ C:/mingw64/include/c++/15.2.0/string_view \
+ C:/mingw64/include/c++/15.2.0/bits/string_view.tcc \
+ C:/mingw64/include/c++/15.2.0/ext/string_conversions.h \
+ C:/mingw64/include/c++/15.2.0/cstdio \
+ C:/mingw64/include/c++/15.2.0/cerrno \
+ C:/mingw64/include/c++/15.2.0/bits/charconv.h \
+ C:/mingw64/include/c++/15.2.0/bits/basic_string.tcc \
  F:/UniversityClone/external/glm/glm/gtc/matrix_transform.hpp \
  F:/UniversityClone/external/glm/glm/ext/matrix_projection.hpp \
  F:/UniversityClone/external/glm/glm/gtc/constants.hpp \
@@ -312,30 +345,11 @@ CMakeFiles/UniversityClone.dir/main.cpp.obj: F:\UniversityClone\main.cpp \
  C:/mingw64/include/c++/15.2.0/iostream \
  C:/mingw64/include/c++/15.2.0/ostream \
  C:/mingw64/include/c++/15.2.0/bits/ostream.h \
- C:/mingw64/include/c++/15.2.0/ios C:/mingw64/include/c++/15.2.0/iosfwd \
- C:/mingw64/include/c++/15.2.0/bits/stringfwd.h \
- C:/mingw64/include/c++/15.2.0/bits/postypes.h \
- C:/mingw64/include/c++/15.2.0/cwchar \
- C:/mingw64/x86_64-w64-mingw32/include/wchar.h \
- C:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
- C:/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h \
- C:/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h \
- C:/mingw64/x86_64-w64-mingw32/include/_mingw_stat64.h \
- C:/mingw64/x86_64-w64-mingw32/include/swprintf.inl \
- C:/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h \
+ C:/mingw64/include/c++/15.2.0/ios \
  C:/mingw64/include/c++/15.2.0/exception \
  C:/mingw64/include/c++/15.2.0/bits/exception_ptr.h \
  C:/mingw64/include/c++/15.2.0/bits/cxxabi_init_exception.h \
  C:/mingw64/include/c++/15.2.0/bits/nested_exception.h \
- C:/mingw64/include/c++/15.2.0/bits/char_traits.h \
- C:/mingw64/include/c++/15.2.0/bits/localefwd.h \
- C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/c++locale.h \
- C:/mingw64/include/c++/15.2.0/clocale \
- C:/mingw64/x86_64-w64-mingw32/include/locale.h \
- C:/mingw64/x86_64-w64-mingw32/include/stdio.h \
- C:/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
- C:/mingw64/include/c++/15.2.0/cctype \
- C:/mingw64/x86_64-w64-mingw32/include/ctype.h \
  C:/mingw64/include/c++/15.2.0/bits/ios_base.h \
  C:/mingw64/include/c++/15.2.0/ext/atomicity.h \
  C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/gthr.h \
@@ -356,17 +370,6 @@ CMakeFiles/UniversityClone.dir/main.cpp.obj: F:\UniversityClone\main.cpp \
  C:/mingw64/x86_64-w64-mingw32/include/pthread_unistd.h \
  C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/atomic_word.h \
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.h \
- C:/mingw64/include/c++/15.2.0/string \
- C:/mingw64/include/c++/15.2.0/bits/ostream_insert.h \
- C:/mingw64/include/c++/15.2.0/bits/cxxabi_forced.h \
- C:/mingw64/include/c++/15.2.0/bits/basic_string.h \
- C:/mingw64/include/c++/15.2.0/string_view \
- C:/mingw64/include/c++/15.2.0/bits/string_view.tcc \
- C:/mingw64/include/c++/15.2.0/ext/string_conversions.h \
- C:/mingw64/include/c++/15.2.0/cstdio \
- C:/mingw64/include/c++/15.2.0/cerrno \
- C:/mingw64/include/c++/15.2.0/bits/charconv.h \
- C:/mingw64/include/c++/15.2.0/bits/basic_string.tcc \
  C:/mingw64/include/c++/15.2.0/bits/locale_classes.tcc \
  C:/mingw64/include/c++/15.2.0/system_error \
  C:/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/error_constants.h \

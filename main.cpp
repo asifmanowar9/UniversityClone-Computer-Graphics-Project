@@ -1,6 +1,11 @@
 #include <glad/gl.h>
 #include <GLFW/glfw3.h>
 
+#include "Camera2D.h"
+#include "Shader.h"
+#include "SpriteRenderer.h"
+#include "Texture2D.h"
+
 #include <glm/glm.hpp>
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/type_ptr.hpp>
@@ -28,6 +33,12 @@ struct Building {
     glm::vec3 color;
     float infoA;
     float infoB;
+};
+
+struct BuildingNode {
+    glm::vec2 position;
+    float triggerRadius;
+    std::string departmentName;
 };
 
 GLuint compileShader(GLenum type, const char* source) {
@@ -142,12 +153,13 @@ int main() {
         layout (location = 1) in vec3 aColor;
 
         uniform mat4 uProjection;
+        uniform mat4 uView;
 
         out vec3 vColor;
 
         void main() {
             vColor = aColor;
-            gl_Position = uProjection * vec4(aPos, 0.0, 1.0);
+            gl_Position = uProjection * uView * vec4(aPos, 0.0, 1.0);
         }
     )";
 
@@ -161,12 +173,75 @@ int main() {
         }
     )";
 
+    const char* spriteVertexShaderSource = R"(
+        #version 330 core
+        layout (location = 0) in vec2 aPos;
+        layout (location = 1) in vec2 aTex;
+
+        uniform mat4 model;
+        uniform mat4 projection;
+        uniform mat4 view;
+
+        out vec2 TexCoord;
+
+        void main() {
+            TexCoord = aTex;
+            gl_Position = projection * view * model * vec4(aPos, 0.0, 1.0);
+        }
+    )";
+
+    const char* spriteFragmentShaderSource = R"(
+        #version 330 core
+        in vec2 TexCoord;
+        out vec4 FragColor;
+
+        uniform sampler2D image;
+        uniform vec3 spriteColor;
+
+        void main() {
+            vec4 texel = texture(image, TexCoord);
+            FragColor = vec4(spriteColor, 1.0) * texel;
+        }
+    )";
+
     const GLuint program = createProgram(vertexShaderSource, fragmentShaderSource);
     if (program == 0) {
         glfwDestroyWindow(window);
         glfwTerminate();
         return -1;
     }
+
+    Shader spriteShader;
+    if (!spriteShader.CompileFromSource(spriteVertexShaderSource, spriteFragmentShaderSource)) {
+        std::cerr << "Failed to compile sprite shader program\n";
+        glDeleteProgram(program);
+        glfwDestroyWindow(window);
+        glfwTerminate();
+        return -1;
+    }
+
+    SpriteRenderer spriteRenderer(spriteShader);
+
+    Texture2D playerTexture;
+    bool playerTextureLoaded = false;
+    const std::vector<std::string> playerTexturePaths = {
+        "assets/player.ppm",
+        "../assets/player.ppm",
+        "../../assets/player.ppm"
+    };
+    for (const std::string& p : playerTexturePaths) {
+        if (playerTexture.loadFromFile(p, false)) {
+            playerTextureLoaded = true;
+            break;
+        }
+    }
+
+    if (!playerTextureLoaded) {
+        std::cerr << "Warning: player texture could not be loaded, using fallback colored quad\n";
+    }
+
+    glEnable(GL_BLEND);
+    glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
 
     GLuint vao = 0;
     GLuint vbo = 0;
@@ -182,6 +257,7 @@ int main() {
     glEnableVertexAttribArray(1);
 
     const GLint projectionLoc = glGetUniformLocation(program, "uProjection");
+    const GLint viewLoc = glGetUniformLocation(program, "uView");
 
     const std::vector<Building> buildings = {
         {"Library", "Books + Study Halls", {18.0f, 24.0f}, {14.0f, 10.0f}, {0.23f, 0.45f, 0.90f}, 0.85f, 0.60f},
@@ -189,11 +265,31 @@ int main() {
         {"Student Center", "Cafeteria + Events", {72.0f, 20.0f}, {18.0f, 11.0f}, {0.20f, 0.72f, 0.44f}, 0.66f, 0.94f},
     };
 
+    const std::vector<BuildingNode> buildingNodes = {
+        {{25.0f, 29.0f}, 10.0f, "Library"},
+        {{52.0f, 51.0f}, 10.0f, "Engineering"},
+        {{81.0f, 25.5f}, 10.0f, "Student Center"},
+    };
+
     glm::vec2 playerPosition = {10.0f, 10.0f};
     const glm::vec2 playerSize = {3.0f, 3.0f};
 
+    const float camHeight = 42.0f;
+    const float initialAspect = static_cast<float>(INITIAL_WIDTH) / static_cast<float>(INITIAL_HEIGHT);
+    const float initialCamWidth = camHeight * initialAspect;
+    Camera2D camera(
+        -initialCamWidth * 0.5f,
+        initialCamWidth * 0.5f,
+        -camHeight * 0.5f,
+        camHeight * 0.5f,
+        -1.0f,
+        1.0f,
+        playerPosition + (playerSize * 0.5f)
+    );
+
     double lastTime = glfwGetTime();
     int activeBuilding = -1;
+    bool showUI = false;
 
     while (!glfwWindowShouldClose(window)) {
         const double now = glfwGetTime();
@@ -219,18 +315,20 @@ int main() {
         playerPosition.y = clampf(playerPosition.y, 0.0f, WORLD_HEIGHT - playerSize.y);
 
         activeBuilding = -1;
-        for (int i = 0; i < static_cast<int>(buildings.size()); ++i) {
-            const Building& b = buildings[i];
-            const glm::vec2 playerCenter = playerPosition + (playerSize * 0.5f);
-            const glm::vec2 buildingCenter = b.position + (b.size * 0.5f);
-            if (glm::distance(playerCenter, buildingCenter) < 10.0f) {
+        showUI = false;
+        const glm::vec2 playerCenter = playerPosition + (playerSize * 0.5f);
+        for (int i = 0; i < static_cast<int>(buildingNodes.size()); ++i) {
+            const BuildingNode& node = buildingNodes[i];
+            const float distanceToNode = glm::distance(playerCenter, node.position);
+            if (distanceToNode < node.triggerRadius) {
+                showUI = true;
                 activeBuilding = i;
                 break;
             }
         }
 
-        if (activeBuilding >= 0) {
-            const std::string title = "University Clone - Near: " + buildings[activeBuilding].name + " | " + buildings[activeBuilding].desc;
+        if (showUI && activeBuilding >= 0) {
+            const std::string title = "University Clone - Near: " + buildingNodes[activeBuilding].departmentName + " | " + buildings[activeBuilding].desc;
             glfwSetWindowTitle(window, title.c_str());
         } else {
             glfwSetWindowTitle(window, "University Clone - 2D Hybrid");
@@ -241,21 +339,25 @@ int main() {
         glfwGetFramebufferSize(window, &fbWidth, &fbHeight);
 
         const float aspect = static_cast<float>(fbWidth) / static_cast<float>(fbHeight);
-        const float camHeight = 42.0f;
         const float camWidth = camHeight * aspect;
 
         glm::vec2 cameraCenter = playerPosition + (playerSize * 0.5f);
         cameraCenter.x = clampf(cameraCenter.x, camWidth * 0.5f, WORLD_WIDTH - camWidth * 0.5f);
         cameraCenter.y = clampf(cameraCenter.y, camHeight * 0.5f, WORLD_HEIGHT - camHeight * 0.5f);
 
-        const glm::mat4 worldProjection = glm::ortho(
-            cameraCenter.x - camWidth * 0.5f,
-            cameraCenter.x + camWidth * 0.5f,
-            cameraCenter.y - camHeight * 0.5f,
-            cameraCenter.y + camHeight * 0.5f,
+        camera.Position = cameraCenter;
+        camera.SetProjection(
+            -camWidth * 0.5f,
+            camWidth * 0.5f,
+            -camHeight * 0.5f,
+            camHeight * 0.5f,
             -1.0f,
             1.0f
         );
+
+        const glm::mat4 worldProjection = camera.GetProjectionMatrix();
+        const glm::mat4 worldView = camera.GetViewMatrix();
+        const glm::mat4 identityView(1.0f);
 
         const glm::mat4 uiProjection = glm::ortho(0.0f, static_cast<float>(fbWidth), 0.0f, static_cast<float>(fbHeight), -1.0f, 1.0f);
 
@@ -282,19 +384,36 @@ int main() {
         for (int i = 0; i < static_cast<int>(buildings.size()); ++i) {
             const Building& b = buildings[i];
             glm::vec3 drawColor = b.color;
-            if (i == activeBuilding) {
+            if (showUI && i == activeBuilding) {
                 drawColor = glm::min(drawColor + glm::vec3(0.18f), glm::vec3(1.0f));
             }
             appendQuad(worldVertices, b.position.x, b.position.y, b.size.x, b.size.y, drawColor);
         }
 
-        // Player
-        appendQuad(worldVertices, playerPosition.x, playerPosition.y, playerSize.x, playerSize.y, {0.95f, 0.95f, 0.12f});
-
         glUniformMatrix4fv(projectionLoc, 1, GL_FALSE, glm::value_ptr(worldProjection));
+        glUniformMatrix4fv(viewLoc, 1, GL_FALSE, glm::value_ptr(worldView));
         glBindBuffer(GL_ARRAY_BUFFER, vbo);
         glBufferData(GL_ARRAY_BUFFER, static_cast<GLsizeiptr>(worldVertices.size() * sizeof(float)), worldVertices.data(), GL_DYNAMIC_DRAW);
         glDrawArrays(GL_TRIANGLES, 0, static_cast<GLsizei>(worldVertices.size() / 5));
+
+        if (playerTextureLoaded) {
+            spriteShader.Use();
+            spriteShader.SetMatrix4("projection", worldProjection);
+            spriteShader.SetMatrix4("view", worldView);
+            spriteRenderer.DrawSprite(playerTexture, playerPosition, playerSize, 0.0f, {1.0f, 1.0f, 1.0f});
+        } else {
+            std::vector<float> fallbackPlayer;
+            fallbackPlayer.reserve(64);
+            appendQuad(fallbackPlayer, playerPosition.x, playerPosition.y, playerSize.x, playerSize.y, {0.95f, 0.95f, 0.12f});
+
+            glUseProgram(program);
+            glBindVertexArray(vao);
+            glUniformMatrix4fv(projectionLoc, 1, GL_FALSE, glm::value_ptr(worldProjection));
+            glUniformMatrix4fv(viewLoc, 1, GL_FALSE, glm::value_ptr(worldView));
+            glBindBuffer(GL_ARRAY_BUFFER, vbo);
+            glBufferData(GL_ARRAY_BUFFER, static_cast<GLsizeiptr>(fallbackPlayer.size() * sizeof(float)), fallbackPlayer.data(), GL_DYNAMIC_DRAW);
+            glDrawArrays(GL_TRIANGLES, 0, static_cast<GLsizei>(fallbackPlayer.size() / 5));
+        }
 
         // ---------------------------
         // UI Layer (screen-space)
@@ -310,7 +429,7 @@ int main() {
         // Base panel
         appendQuad(uiVertices, panelX, panelY, panelW, panelH, {0.08f, 0.10f, 0.12f});
 
-        if (activeBuilding >= 0) {
+        if (showUI && activeBuilding >= 0) {
             const Building& b = buildings[activeBuilding];
             appendQuad(uiVertices, panelX + 10.0f, panelY + panelH - 26.0f, panelW - 20.0f, 16.0f, b.color);
             appendQuad(uiVertices, panelX + 16.0f, panelY + 78.0f, (panelW - 32.0f) * b.infoA, 14.0f, {0.20f, 0.75f, 0.98f});
@@ -322,7 +441,10 @@ int main() {
             appendQuad(uiVertices, panelX + 16.0f, panelY + 44.0f, panelW - 32.0f, 10.0f, {0.25f, 0.33f, 0.28f});
         }
 
+        glUseProgram(program);
+        glBindVertexArray(vao);
         glUniformMatrix4fv(projectionLoc, 1, GL_FALSE, glm::value_ptr(uiProjection));
+        glUniformMatrix4fv(viewLoc, 1, GL_FALSE, glm::value_ptr(identityView));
         glBufferData(GL_ARRAY_BUFFER, static_cast<GLsizeiptr>(uiVertices.size() * sizeof(float)), uiVertices.data(), GL_DYNAMIC_DRAW);
         glDrawArrays(GL_TRIANGLES, 0, static_cast<GLsizei>(uiVertices.size() / 5));
 

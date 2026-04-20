@@ -86,11 +86,101 @@ CMakeFiles/UniversityClone.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UniversityClone.dir/main.cpp.s"
 	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\UniversityClone\main.cpp -o CMakeFiles\UniversityClone.dir\main.cpp.s
 
+CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj: CMakeFiles/UniversityClone.dir/flags.make
+CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj: CMakeFiles/UniversityClone.dir/includes_CXX.rsp
+CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj: F:/UniversityClone/Camera2D.cpp
+CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj: CMakeFiles/UniversityClone.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj -MF CMakeFiles\UniversityClone.dir\Camera2D.cpp.obj.d -o CMakeFiles\UniversityClone.dir\Camera2D.cpp.obj -c F:\UniversityClone\Camera2D.cpp
+
+CMakeFiles/UniversityClone.dir/Camera2D.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/UniversityClone.dir/Camera2D.cpp.i"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\UniversityClone\Camera2D.cpp > CMakeFiles\UniversityClone.dir\Camera2D.cpp.i
+
+CMakeFiles/UniversityClone.dir/Camera2D.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UniversityClone.dir/Camera2D.cpp.s"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\UniversityClone\Camera2D.cpp -o CMakeFiles\UniversityClone.dir\Camera2D.cpp.s
+
+CMakeFiles/UniversityClone.dir/Player.cpp.obj: CMakeFiles/UniversityClone.dir/flags.make
+CMakeFiles/UniversityClone.dir/Player.cpp.obj: CMakeFiles/UniversityClone.dir/includes_CXX.rsp
+CMakeFiles/UniversityClone.dir/Player.cpp.obj: F:/UniversityClone/Player.cpp
+CMakeFiles/UniversityClone.dir/Player.cpp.obj: CMakeFiles/UniversityClone.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/UniversityClone.dir/Player.cpp.obj"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/UniversityClone.dir/Player.cpp.obj -MF CMakeFiles\UniversityClone.dir\Player.cpp.obj.d -o CMakeFiles\UniversityClone.dir\Player.cpp.obj -c F:\UniversityClone\Player.cpp
+
+CMakeFiles/UniversityClone.dir/Player.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/UniversityClone.dir/Player.cpp.i"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\UniversityClone\Player.cpp > CMakeFiles\UniversityClone.dir\Player.cpp.i
+
+CMakeFiles/UniversityClone.dir/Player.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UniversityClone.dir/Player.cpp.s"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\UniversityClone\Player.cpp -o CMakeFiles\UniversityClone.dir\Player.cpp.s
+
+CMakeFiles/UniversityClone.dir/Shader.cpp.obj: CMakeFiles/UniversityClone.dir/flags.make
+CMakeFiles/UniversityClone.dir/Shader.cpp.obj: CMakeFiles/UniversityClone.dir/includes_CXX.rsp
+CMakeFiles/UniversityClone.dir/Shader.cpp.obj: F:/UniversityClone/Shader.cpp
+CMakeFiles/UniversityClone.dir/Shader.cpp.obj: CMakeFiles/UniversityClone.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/UniversityClone.dir/Shader.cpp.obj"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/UniversityClone.dir/Shader.cpp.obj -MF CMakeFiles\UniversityClone.dir\Shader.cpp.obj.d -o CMakeFiles\UniversityClone.dir\Shader.cpp.obj -c F:\UniversityClone\Shader.cpp
+
+CMakeFiles/UniversityClone.dir/Shader.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/UniversityClone.dir/Shader.cpp.i"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\UniversityClone\Shader.cpp > CMakeFiles\UniversityClone.dir\Shader.cpp.i
+
+CMakeFiles/UniversityClone.dir/Shader.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UniversityClone.dir/Shader.cpp.s"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\UniversityClone\Shader.cpp -o CMakeFiles\UniversityClone.dir\Shader.cpp.s
+
+CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj: CMakeFiles/UniversityClone.dir/flags.make
+CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj: CMakeFiles/UniversityClone.dir/includes_CXX.rsp
+CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj: F:/UniversityClone/Texture2D.cpp
+CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj: CMakeFiles/UniversityClone.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj -MF CMakeFiles\UniversityClone.dir\Texture2D.cpp.obj.d -o CMakeFiles\UniversityClone.dir\Texture2D.cpp.obj -c F:\UniversityClone\Texture2D.cpp
+
+CMakeFiles/UniversityClone.dir/Texture2D.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/UniversityClone.dir/Texture2D.cpp.i"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\UniversityClone\Texture2D.cpp > CMakeFiles\UniversityClone.dir\Texture2D.cpp.i
+
+CMakeFiles/UniversityClone.dir/Texture2D.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UniversityClone.dir/Texture2D.cpp.s"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\UniversityClone\Texture2D.cpp -o CMakeFiles\UniversityClone.dir\Texture2D.cpp.s
+
+CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj: CMakeFiles/UniversityClone.dir/flags.make
+CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj: CMakeFiles/UniversityClone.dir/includes_CXX.rsp
+CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj: F:/UniversityClone/SpriteRenderer.cpp
+CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj: CMakeFiles/UniversityClone.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj -MF CMakeFiles\UniversityClone.dir\SpriteRenderer.cpp.obj.d -o CMakeFiles\UniversityClone.dir\SpriteRenderer.cpp.obj -c F:\UniversityClone\SpriteRenderer.cpp
+
+CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.i"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\UniversityClone\SpriteRenderer.cpp > CMakeFiles\UniversityClone.dir\SpriteRenderer.cpp.i
+
+CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.s"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\UniversityClone\SpriteRenderer.cpp -o CMakeFiles\UniversityClone.dir\SpriteRenderer.cpp.s
+
+CMakeFiles/UniversityClone.dir/TileMap.cpp.obj: CMakeFiles/UniversityClone.dir/flags.make
+CMakeFiles/UniversityClone.dir/TileMap.cpp.obj: CMakeFiles/UniversityClone.dir/includes_CXX.rsp
+CMakeFiles/UniversityClone.dir/TileMap.cpp.obj: F:/UniversityClone/TileMap.cpp
+CMakeFiles/UniversityClone.dir/TileMap.cpp.obj: CMakeFiles/UniversityClone.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/UniversityClone.dir/TileMap.cpp.obj"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/UniversityClone.dir/TileMap.cpp.obj -MF CMakeFiles\UniversityClone.dir\TileMap.cpp.obj.d -o CMakeFiles\UniversityClone.dir\TileMap.cpp.obj -c F:\UniversityClone\TileMap.cpp
+
+CMakeFiles/UniversityClone.dir/TileMap.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/UniversityClone.dir/TileMap.cpp.i"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E F:\UniversityClone\TileMap.cpp > CMakeFiles\UniversityClone.dir\TileMap.cpp.i
+
+CMakeFiles/UniversityClone.dir/TileMap.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/UniversityClone.dir/TileMap.cpp.s"
+	C:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S F:\UniversityClone\TileMap.cpp -o CMakeFiles\UniversityClone.dir\TileMap.cpp.s
+
 CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj: CMakeFiles/UniversityClone.dir/flags.make
 CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj: CMakeFiles/UniversityClone.dir/includes_C.rsp
 CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj: F:/UniversityClone/external/glad/src/gl.c
 CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj: CMakeFiles/UniversityClone.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj"
 	C:\mingw64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj -MF CMakeFiles\UniversityClone.dir\external\glad\src\gl.c.obj.d -o CMakeFiles\UniversityClone.dir\external\glad\src\gl.c.obj -c F:\UniversityClone\external\glad\src\gl.c
 
 CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.i: cmake_force
@@ -104,19 +194,31 @@ CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.s: cmake_force
 # Object files for target UniversityClone
 UniversityClone_OBJECTS = \
 "CMakeFiles/UniversityClone.dir/main.cpp.obj" \
+"CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj" \
+"CMakeFiles/UniversityClone.dir/Player.cpp.obj" \
+"CMakeFiles/UniversityClone.dir/Shader.cpp.obj" \
+"CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj" \
+"CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj" \
+"CMakeFiles/UniversityClone.dir/TileMap.cpp.obj" \
 "CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj"
 
 # External object files for target UniversityClone
 UniversityClone_EXTERNAL_OBJECTS =
 
 UniversityClone.exe: CMakeFiles/UniversityClone.dir/main.cpp.obj
+UniversityClone.exe: CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj
+UniversityClone.exe: CMakeFiles/UniversityClone.dir/Player.cpp.obj
+UniversityClone.exe: CMakeFiles/UniversityClone.dir/Shader.cpp.obj
+UniversityClone.exe: CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj
+UniversityClone.exe: CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj
+UniversityClone.exe: CMakeFiles/UniversityClone.dir/TileMap.cpp.obj
 UniversityClone.exe: CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj
 UniversityClone.exe: CMakeFiles/UniversityClone.dir/build.make
 UniversityClone.exe: F:/UniversityClone/external/glfw/glfw-3.4.bin.WIN64/lib-mingw-w64/libglfw3.a
 UniversityClone.exe: CMakeFiles/UniversityClone.dir/linkLibs.rsp
 UniversityClone.exe: CMakeFiles/UniversityClone.dir/objects1.rsp
 UniversityClone.exe: CMakeFiles/UniversityClone.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable UniversityClone.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=F:\UniversityClone\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable UniversityClone.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\UniversityClone.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

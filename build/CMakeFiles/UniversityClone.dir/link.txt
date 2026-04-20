@@ -1,3 +1,3 @@
 C:\mingw64\bin\cmake.exe -E rm -f CMakeFiles\UniversityClone.dir/objects.a
 C:\mingw64\bin\ar.exe qc CMakeFiles\UniversityClone.dir/objects.a @CMakeFiles\UniversityClone.dir\objects1.rsp
-C:\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\UniversityClone.dir/objects.a -Wl,--no-whole-archive -o UniversityClone.exe -Wl,--out-implib,libUniversityClone.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\UniversityClone.dir\linkLibs.rsp
+C:\mingw64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\UniversityClone.dir/objects.a -Wl,--no-whole-archive -o UniversityClone.exe -Wl,--out-implib,libUniversityClone.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\UniversityClone.dir\linkLibs.rsp

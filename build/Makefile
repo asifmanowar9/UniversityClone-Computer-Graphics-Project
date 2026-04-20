@@ -128,6 +128,150 @@ UniversityClone/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/build
 .PHONY : UniversityClone/fast
 
+Camera2D.obj: Camera2D.cpp.obj
+.PHONY : Camera2D.obj
+
+# target to build an object file
+Camera2D.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj
+.PHONY : Camera2D.cpp.obj
+
+Camera2D.i: Camera2D.cpp.i
+.PHONY : Camera2D.i
+
+# target to preprocess a source file
+Camera2D.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Camera2D.cpp.i
+.PHONY : Camera2D.cpp.i
+
+Camera2D.s: Camera2D.cpp.s
+.PHONY : Camera2D.s
+
+# target to generate assembly for a file
+Camera2D.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Camera2D.cpp.s
+.PHONY : Camera2D.cpp.s
+
+Player.obj: Player.cpp.obj
+.PHONY : Player.obj
+
+# target to build an object file
+Player.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Player.cpp.obj
+.PHONY : Player.cpp.obj
+
+Player.i: Player.cpp.i
+.PHONY : Player.i
+
+# target to preprocess a source file
+Player.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Player.cpp.i
+.PHONY : Player.cpp.i
+
+Player.s: Player.cpp.s
+.PHONY : Player.s
+
+# target to generate assembly for a file
+Player.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Player.cpp.s
+.PHONY : Player.cpp.s
+
+Shader.obj: Shader.cpp.obj
+.PHONY : Shader.obj
+
+# target to build an object file
+Shader.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Shader.cpp.obj
+.PHONY : Shader.cpp.obj
+
+Shader.i: Shader.cpp.i
+.PHONY : Shader.i
+
+# target to preprocess a source file
+Shader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Shader.cpp.i
+.PHONY : Shader.cpp.i
+
+Shader.s: Shader.cpp.s
+.PHONY : Shader.s
+
+# target to generate assembly for a file
+Shader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Shader.cpp.s
+.PHONY : Shader.cpp.s
+
+SpriteRenderer.obj: SpriteRenderer.cpp.obj
+.PHONY : SpriteRenderer.obj
+
+# target to build an object file
+SpriteRenderer.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj
+.PHONY : SpriteRenderer.cpp.obj
+
+SpriteRenderer.i: SpriteRenderer.cpp.i
+.PHONY : SpriteRenderer.i
+
+# target to preprocess a source file
+SpriteRenderer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.i
+.PHONY : SpriteRenderer.cpp.i
+
+SpriteRenderer.s: SpriteRenderer.cpp.s
+.PHONY : SpriteRenderer.s
+
+# target to generate assembly for a file
+SpriteRenderer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.s
+.PHONY : SpriteRenderer.cpp.s
+
+Texture2D.obj: Texture2D.cpp.obj
+.PHONY : Texture2D.obj
+
+# target to build an object file
+Texture2D.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj
+.PHONY : Texture2D.cpp.obj
+
+Texture2D.i: Texture2D.cpp.i
+.PHONY : Texture2D.i
+
+# target to preprocess a source file
+Texture2D.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Texture2D.cpp.i
+.PHONY : Texture2D.cpp.i
+
+Texture2D.s: Texture2D.cpp.s
+.PHONY : Texture2D.s
+
+# target to generate assembly for a file
+Texture2D.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/Texture2D.cpp.s
+.PHONY : Texture2D.cpp.s
+
+TileMap.obj: TileMap.cpp.obj
+.PHONY : TileMap.obj
+
+# target to build an object file
+TileMap.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/TileMap.cpp.obj
+.PHONY : TileMap.cpp.obj
+
+TileMap.i: TileMap.cpp.i
+.PHONY : TileMap.i
+
+# target to preprocess a source file
+TileMap.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/TileMap.cpp.i
+.PHONY : TileMap.cpp.i
+
+TileMap.s: TileMap.cpp.s
+.PHONY : TileMap.s
+
+# target to generate assembly for a file
+TileMap.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\UniversityClone.dir\build.make CMakeFiles/UniversityClone.dir/TileMap.cpp.s
+.PHONY : TileMap.cpp.s
+
 external/glad/src/gl.obj: external/glad/src/gl.c.obj
 .PHONY : external/glad/src/gl.obj
 
@@ -185,6 +329,24 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... UniversityClone
+	@echo ... Camera2D.obj
+	@echo ... Camera2D.i
+	@echo ... Camera2D.s
+	@echo ... Player.obj
+	@echo ... Player.i
+	@echo ... Player.s
+	@echo ... Shader.obj
+	@echo ... Shader.i
+	@echo ... Shader.s
+	@echo ... SpriteRenderer.obj
+	@echo ... SpriteRenderer.i
+	@echo ... SpriteRenderer.s
+	@echo ... Texture2D.obj
+	@echo ... Texture2D.i
+	@echo ... Texture2D.s
+	@echo ... TileMap.obj
+	@echo ... TileMap.i
+	@echo ... TileMap.s
 	@echo ... external/glad/src/gl.obj
 	@echo ... external/glad/src/gl.i
 	@echo ... external/glad/src/gl.s

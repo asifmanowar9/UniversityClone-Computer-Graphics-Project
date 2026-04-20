@@ -7,6 +7,42 @@
 },
 {
   "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/UniversityClone.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UniversityClone.dir\\Camera2D.cpp.obj -c F:\\UniversityClone\\Camera2D.cpp",
+  "file": "F:/UniversityClone/Camera2D.cpp",
+  "output": "CMakeFiles/UniversityClone.dir/Camera2D.cpp.obj"
+},
+{
+  "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/UniversityClone.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UniversityClone.dir\\Player.cpp.obj -c F:\\UniversityClone\\Player.cpp",
+  "file": "F:/UniversityClone/Player.cpp",
+  "output": "CMakeFiles/UniversityClone.dir/Player.cpp.obj"
+},
+{
+  "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/UniversityClone.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UniversityClone.dir\\Shader.cpp.obj -c F:\\UniversityClone\\Shader.cpp",
+  "file": "F:/UniversityClone/Shader.cpp",
+  "output": "CMakeFiles/UniversityClone.dir/Shader.cpp.obj"
+},
+{
+  "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/UniversityClone.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UniversityClone.dir\\Texture2D.cpp.obj -c F:\\UniversityClone\\Texture2D.cpp",
+  "file": "F:/UniversityClone/Texture2D.cpp",
+  "output": "CMakeFiles/UniversityClone.dir/Texture2D.cpp.obj"
+},
+{
+  "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/UniversityClone.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UniversityClone.dir\\SpriteRenderer.cpp.obj -c F:\\UniversityClone\\SpriteRenderer.cpp",
+  "file": "F:/UniversityClone/SpriteRenderer.cpp",
+  "output": "CMakeFiles/UniversityClone.dir/SpriteRenderer.cpp.obj"
+},
+{
+  "directory": "F:/UniversityClone/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/UniversityClone.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\UniversityClone.dir\\TileMap.cpp.obj -c F:\\UniversityClone\\TileMap.cpp",
+  "file": "F:/UniversityClone/TileMap.cpp",
+  "output": "CMakeFiles/UniversityClone.dir/TileMap.cpp.obj"
+},
+{
+  "directory": "F:/UniversityClone/build",
   "command": "C:\\mingw64\\bin\\gcc.exe  @CMakeFiles/UniversityClone.dir/includes_C.rsp -g -o CMakeFiles\\UniversityClone.dir\\external\\glad\\src\\gl.c.obj -c F:\\UniversityClone\\external\\glad\\src\\gl.c",
   "file": "F:/UniversityClone/external/glad/src/gl.c",
   "output": "CMakeFiles/UniversityClone.dir/external/glad/src/gl.c.obj"
